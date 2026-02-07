@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "groups": [
+    { "id": 1, "name": "Jaipur Weekend", "currency": "INR", "members": ["Harshit", "Rohan", "Ananya"] }
+  ]
+}
