@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.0 — 2026-02-09
+- Added multi-mode split engine, greedy debt simplification, and group statistics.
+
 ## 0.2.0 — 2026-02-05
 - Added integer cent math helpers and automated currency test suite.
 
