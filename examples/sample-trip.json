@@ -1,6 +1,39 @@
 {
   "version": 1,
+  "nextGroupId": 2,
+  "nextExpenseId": 4,
   "groups": [
-    { "id": 1, "name": "Jaipur Weekend", "currency": "INR", "members": ["Harshit", "Rohan", "Ananya"], "expenses": [{ "id": 1, "title": "Train Tickets", "amount": 3600, "paidBy": "Harshit" }] }
+    {
+      "id": 1,
+      "name": "Jaipur Weekend",
+      "currency": "INR",
+      "members": ["Harshit", "Rohan", "Ananya"],
+      "expenses": [
+        {
+          "id": 1,
+          "title": "Train Tickets",
+          "amount": 3600,
+          "paidBy": "Harshit",
+          "participants": ["Harshit", "Rohan", "Ananya"],
+          "mode": "equal"
+        },
+        {
+          "id": 2,
+          "title": "Dinner Fort View",
+          "amount": 1800,
+          "paidBy": "Rohan",
+          "participants": ["Harshit", "Rohan", "Ananya"],
+          "mode": "equal"
+        },
+        {
+          "id": 3,
+          "title": "Cab Rental",
+          "amount": 1200,
+          "paidBy": "Ananya",
+          "participants": ["Harshit", "Rohan", "Ananya"],
+          "mode": "equal"
+        }
+      ]
+    }
   ]
 }
