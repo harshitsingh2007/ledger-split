@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.0 — 2026-02-15
+- Added LedgerService, atomic ledgerStore, CSV/Markdown exporters, and service tests.
+
 ## 0.3.0 — 2026-02-09
 - Added multi-mode split engine, greedy debt simplification, and group statistics.
 
