@@ -106,3 +106,35 @@ input:user-invalid {
   color: var(--error);
 }
 
+.btn {
+  min-height: 44px;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.status-text {
+  min-height: 1.4rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.groups-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.group-card {
+  border: 1px solid var(--border);
+  border-radius: 0.7rem;
+  padding: 1rem;
+}
