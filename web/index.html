@@ -1,5 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head><meta charset="UTF-8" /><title>LedgerSplit</title></head>
-  <body><header><h1>LedgerSplit</h1></header><main></main></body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>LedgerSplit — Expense Settlement Ledger</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="top-bar">
+      <div class="shell header-flex">
+        <div>
+          <h1>LedgerSplit</h1>
+          <p class="muted">Track shared bills and minimize settlement transfers.</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="shell layout">
+      <section class="panel" aria-labelledby="group-form-heading">
+        <h2 id="group-form-heading">Create Expense Group</h2>
+        <form id="group-form" action="/api/groups" method="POST" aria-labelledby="group-form-heading" novalidate>
+          <div class="grid">
+            <div class="field">
+              <label for="group-name">Group Name <span aria-hidden="true">*</span></label>
+              <span id="group-name-hint" class="hint">At least 2 characters (e.g., Goa Trip).</span>
+              <input
+                type="text"
+                id="group-name"
+                name="name"
+                required
+                minlength="2"
+                autocomplete="off"
+                aria-describedby="group-name-hint"
+                data-error="group-name-error"
+              />
+              <p id="group-name-error" class="error-msg" hidden>
+                <span role="img" aria-label="Error">!</span> Enter a group name with at least 2 characters.
+              </p>
+            </div>
+
+            <div class="field">
+              <label for="group-members">Members (comma separated) <span aria-hidden="true">*</span></label>
+              <span id="group-members-hint" class="hint">Include at least two member names.</span>
+              <input
+                type="text"
+                id="group-members"
+                name="members"
+                required
+                autocomplete="off"
+                placeholder="Aarav, Diya, Kabir"
+                aria-describedby="group-members-hint"
+                data-error="group-members-error"
+              />
+              <p id="group-members-error" class="error-msg" hidden>
+                <span role="img" aria-label="Error">!</span> Provide at least two unique member names separated by commas.
+              </p>
+            </div>
+
+            <div class="field">
+              <label for="group-currency">Currency</label>
+              <select id="group-currency" name="currency">
+                <option value="INR">INR (Rs.)</option>
+                <option value="USD">USD ($)</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn">Create Group</button>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="groups-heading">
+        <h2 id="groups-heading">Active Groups &amp; Settlements</h2>
+        <p id="ledger-status" role="status" class="status-text"></p>
+        <div id="groups-container" class="groups-grid"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./ledger.js"></script>
+  </body>
 </html>
