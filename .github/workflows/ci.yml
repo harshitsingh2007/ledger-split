@@ -3,6 +3,8 @@ name: LedgerSplit CI
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
 
 jobs:
   verify:
@@ -14,3 +16,5 @@ jobs:
           node-version: 20
       - name: Check JS syntax
         run: npm run check
+      - name: Run unit and integration tests
+        run: npm test
