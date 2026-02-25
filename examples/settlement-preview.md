@@ -2,4 +2,7 @@
 
 Total expenses recorded: 3
 
-All net balances resolved cleanly in 2 transfers.
+| From | To | Amount |
+| :--- | :--- | ---: |
+| Ananya | Harshit | Rs.1066.66 |
+| Rohan | Harshit | Rs.466.67 |
