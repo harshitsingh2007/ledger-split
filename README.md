@@ -8,3 +8,11 @@ Group expense splitter, minimal-transfer debt-simplification engine, and browser
 - **Debt Simplification**: Greedy net-balance settlement algorithm minimizing the number of transfers between group members.
 - **Receipts & Exports**: Export expenses as sanitized CSV or Markdown settlement tables over HTTP or CLI.
 - **Zero Dependencies**: Built exclusively with Node.js built-in modules (`http`, `fs`, `node:test`).
+
+## Scripts
+
+```bash
+npm run check   # Verify syntax across server, CLI, and browser scripts
+npm test        # Run all unit, HTTP server, and CLI integration tests
+npm start       # Launch local ledger UI & API on port 4200
+```
