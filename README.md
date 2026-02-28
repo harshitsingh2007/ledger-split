@@ -16,3 +16,5 @@ npm run check   # Verify syntax across server, CLI, and browser scripts
 npm test        # Run all unit, HTTP server, and CLI integration tests
 npm start       # Launch local ledger UI & API on port 4200
 ```
+
+See [Settlement Math](docs/SETTLEMENT_MATH.md), [API Reference](docs/API.md), and [CLI Guide](docs/CLI.md).
